@@ -2,8 +2,6 @@
 
 ## config.cpp
 
-Open your Wheel.p3d
-
 #### Important!
 
 > [!IMPORTANT]
