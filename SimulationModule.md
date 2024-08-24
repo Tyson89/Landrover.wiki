@@ -1,7 +1,9 @@
 # SimulationModule
 
-> [!NOTE]
+> [!IMPORTANT]
 > Bohemia has a Vehicle Configuration Documentation available here: https://community.bistudio.com/wiki/DayZ:Vehicle_Configuration
+
+> [!NOTE]
 > In here i will try to explain what is not covered on the official Documentation (yet).
 > Some hints and some detailled explanations were given by cznickl3ss which were shared in Enfusion Modders Discord.
 
