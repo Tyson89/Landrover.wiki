@@ -9,6 +9,10 @@
 > You might have imported a few items without an actual Fire Geometry and got away with it.
 > You will not get away with it when importing a Vehicle!
 
+> [!NOTE]
+> It is not necessary to add any Proxies into Geometry LOD.
+> Proxies will not animate + will not have any collision on Vehicles Geometry LOD.
+
 <details>
 
 <summary>Resolution</summary>
