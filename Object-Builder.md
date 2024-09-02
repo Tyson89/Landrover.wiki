@@ -104,8 +104,8 @@
 | Truck Battery | TruckBattery |
 | Spark Plug | SparkPlug |
 | Glow Plug | GlowPlug |
-| Relector | Reflector_1_1 | Front Left
-| Relector | Reflector_2_1 | Front Right
+| Relector | Reflector_1_1 |
+| Relector | Reflector_2_1 |
 
 
 **These can be present in the following LOD's:**
