@@ -5,6 +5,14 @@
 > In here i will try to explain what is not covered on the official Documentation (yet).
 > Some hints and some detailled explanations were given by cznickl3ss which were shared in Enfusion Modders Discord.
 
+<details>
+
+<summary>Test</summary>
+
+## TestHeader
+
+</details>
+
 # class Axles
 
 ## wheelHubMass
