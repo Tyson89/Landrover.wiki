@@ -47,6 +47,8 @@ torqueCurve[]=
 
 <summary>class Clutch</summary>
 
+# class Clutch
+
 | Property | Description |
 | --- | --- |
 | maxTorqueTransfer | Maximal torque in Nm that the clutch can transfer before it starts to slip. |
