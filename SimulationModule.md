@@ -11,10 +11,9 @@
 
 # class Engine
 
-**torqueCurve**
-
-```
-The torqueCurve will define how much torque (in Newton Meters) will be used with how much rpm.
+| Property | Description |
+| --- | --- |
+| torqueCurve | The torqueCurve will define how much torque (in Newton Meters) will be used with how much rpm.
 
 example: torqueCurve[]={650,0,850,110,1200,150,2500,200,4350,160,7300,0};
 
@@ -30,57 +29,17 @@ torqueCurve[]=
     7300,0
 };
 
-The first number is the rpm, the second the amount of torque applied.
-```
-
-**inertia**
-
-```
-Inertia is pretty much self-explanatory. The amount of Inertia you should define, depends on what kind of Vehicle you will import.
+The first number is the rpm, the second the amount of torque applied. |
+| inertia | Inertia is pretty much self-explanatory. The amount of Inertia you should define, depends on what kind of Vehicle you will import.
 If it's a Racing Car, then it should have a low value, if it's a old Truck (example: Vanilla V3S) it should have a high value.
-Play around and test with it.
-```
-
-**frictionTorque**
-
-```
-The minimum friction torque (Nm) which will always be applied by the engine.
-```
-
-**rollingFriction**
-
-```
-Coefficient multiplied by the frictionTorque.
-```
-
-**viscousFriction**
-
-```
-Coefficient multiplied by the frictionTorque squared.
-```
-
-**rpmIdle**
-
-```
-How much rpm when Vehicle is in Idle state.
-```
-
-**rpmMin**
-
-```
-How much rpm is needed for the Vehicle to start moving. This value must be more than rpmIdle.
-```
-
-**rpmClutch**
-
-```
-Could also be described as "Shift speed" It's basically the engine RPM the engine runs at all the time under load due to the properties of the clutch system.
-```
-**rpmRedline**
-
-```
-The rpm value where the redlining will start.
-```
+Play around and test with it. |
+| frictionTorque | The minimum friction torque (Nm) which will always be applied by the engine. |
+| rollingFriction | Coefficient multiplied by the frictionTorque. |
+| viscousFriction | Coefficient multiplied by the frictionTorque squared. |
+| rpmIdle | How much rpm when Vehicle is in Idle state. |
+| rpmMin | How much rpm is needed for the Vehicle to start moving. This value must be more than rpmIdle. |
+| rpmClutch | Could also be described as "Shift speed" It's basically the engine RPM the engine runs at all the time under load due to the properties of the clutch system. |
+| rpmRedline | The rpm value where the redlining will start. |
 
 
 </details>
