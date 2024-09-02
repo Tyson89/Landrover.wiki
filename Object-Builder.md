@@ -4,14 +4,12 @@
 > There are a few very specific things to consider.
 > Do not rush. Take your time. It's not Rocket Science, but you need patience.
 
-> [!IMPORTANT]
-> You will need a Fire Geometry!
-> You might have imported a few items without an actual Fire Geometry and got away with it.
-> You will not get away with it when importing a Vehicle!
 
-> [!NOTE]
-> It is not necessary to add any Proxies into Geometry LOD.
-> Proxies will not animate + will not have any collision on Vehicles Geometry LOD.
+> [!IMPORTANT]
+> Fire Geometry!
+- You will need a Fire Geometry!
+- You might have imported a few items without an actual Fire Geometry and got away with it.
+- You will not get away with it when importing a Vehicle!
 
 
 ## Resolution
@@ -22,6 +20,10 @@
 ## Geometry
 
 ![Geometry](https://github.com/user-attachments/assets/3ec01849-561d-4648-942e-f916fa2f83a5)
+
+> [!NOTE]
+> It is not necessary to add any Proxies into Geometry LOD.
+> Proxies will not animate + will not have any collision on Vehicles Geometry LOD.
 
 Important things to check:
 
@@ -49,6 +51,12 @@ __**Checking Wheel Hubs**__
 | Front Right | wheel_2_1_damper_land |
 | Back Left | wheel_1_2_damper_land |
 | Back Right | wheel_2_2_damper_land |
+
+__**Adjusting Center of Mass**__
+
+- Adjusting the Center of Mass is very important for the stability of the Vehicle.
+- If the Center of Mass is leaning too much to the right or left, then you will notice this In-game when driving.
+- You must make sure your Vehicle is centered on the X Axis!
 
 ## Memory
 
