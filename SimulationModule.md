@@ -59,6 +59,30 @@ Coefficient multiplied by the frictionTorque.
 Coefficient multiplied by the frictionTorque squared.
 ```
 
+**rpmIdle**
+
+```
+How much rpm when Vehicle is in Idle state.
+```
+
+**rpmMin**
+
+```
+How much rpm is needed for the Vehicle to start moving. This value must be more than rpmIdle.
+```
+
+**rpmClutch**
+
+```
+Could also be described as "Shift speed" It's basically the engine RPM the engine runs at all the time under load due to the properties of the clutch system.
+```
+**rpmRedline**
+
+```
+The rpm value where the redlining will start.
+```
+
+
 </details>
 
 <details>
