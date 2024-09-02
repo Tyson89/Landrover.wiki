@@ -77,14 +77,6 @@ torqueCurve[]=
 
 # class CentralDifferential
 
-> [!NOTE]
-> Valid only for AWD and 642 drivetrains. It is the differential connecting gearbox with the rest of the driveline.
-
-> [!INFO]
-> The gear ratio has a significant impact on a vehicle's acceleration. A lower gear ratio will result in a slower acceleration than a gear ratio that is > higher.
-> It will also allow a vehicle to reach a higher top speed. If you're looking to improve acceleration, a numerically higher gear ratio is the way to go.
-> This is because a higher gear ratio will provide more torque to the wheels, allowing the vehicle to accelerate faster.
-
 | Property | Description |
 | --- | --- |
 | ratio| Manual or Automatic Gearbox. Supported are: "GEARBOX_MANUAL" and "GEARBOX_AUTOMATIC" |
@@ -107,3 +99,11 @@ torqueCurve[]=
 | travelMaxUp and travelMaxDown | travelMaxUp and travelMaxDown are describing how far the wheel can go up/down from the modelled position for the Simulation. Both represent the vertical movement of the wheels. |
 
 </details>
+
+> [!NOTE]
+> Valid only for AWD and 642 drivetrains. It is the differential connecting gearbox with the rest of the driveline.
+
+> [!TIP]
+> The gear ratio has a significant impact on a vehicle's acceleration. A lower gear ratio will result in a slower acceleration than a gear ratio that is > higher.
+> It will also allow a vehicle to reach a higher top speed. If you're looking to improve acceleration, a numerically higher gear ratio is the way to go.
+> This is because a higher gear ratio will provide more torque to the wheels, allowing the vehicle to accelerate faster.
