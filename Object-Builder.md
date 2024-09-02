@@ -25,6 +25,8 @@ Example:
 
 ![Screenshot 09-02-2024 17 44 38](https://github.com/user-attachments/assets/944bca77-55b2-44ed-8451-e741b6131494)
 
+**TBD**
+
 
 ## Geometry
 
@@ -71,15 +73,21 @@ __**Adjusting Center of Mass**__
 
 ![Memory](https://github.com/user-attachments/assets/2bb36470-914c-4437-ab8b-2b9d649cf35d)
 
+**TBD**
+
 
 ## View Geometry
 
 ![ViewGeo](https://github.com/user-attachments/assets/5435f47d-b002-46df-9c37-4020f68572c8)
 
+**TBD**
+
 
 ## Fire Geometry
 
 ![FireGeo](https://github.com/user-attachments/assets/3141a805-41f8-491c-a0f2-f7df05dadd90)
+
+**TBD**
 
 
 # Proxies
