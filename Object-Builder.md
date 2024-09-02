@@ -73,7 +73,7 @@ __**Adjusting Center of Mass**__
 > [!TIP]
 > You have to disable DirectX to see the center of Mass:
 
-![centerofmass](https://github.com/user-attachments/assets/ca430662-7954-46d3-97d4-7bfbc080fd57)
+![centerofmass](https://github.com/user-attachments/assets/27b29a0b-f138-4286-86f2-302cb1d1fa0a)
 
 ---
 
