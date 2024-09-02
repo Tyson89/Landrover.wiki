@@ -49,51 +49,12 @@ torqueCurve[]=
 
 # class Axles
 
-**wheelHubMass**
-
-```
-This value is in KG (Kilogram) and will only apply if no Wheel is attached.
-```
-
-**wheelHubRadius**
-
-```
-Actual radius of the Wheel Hub to prevent that the Vehicle will sink into the ground when no Wheel is attached.
-To get the correct radius of the Wheel Hub, we must open the P3D of the Vehicle itself.
-Click on the "Select Vertices" button at the top.
-Go into Geometry LOD.
-The Wheel Hub should be named "wheel_1_1_damper_land", "wheel_2_1_damper_land" etc. Choose one.
-Now select the vertices furthest down or up of the actual hub and press SHIFT + E.
-What we need is the value of the Y axis, in the case of our Landerover it is "0.284".
-Make sure to **not** use minus values when adding it into the config.
-If your Rear Hubs don't have the same height than your Front Hubs, then do it again for them.
-```
-
-**stiffness**
-
-```
-Stiffness is the force in Newtons per Meter that acts per unit length of the Suspension System.
-Depending on your Weight (Mass) you set in your Vehicles Geometry LOD, this entry may vary,
-as it needs to overcome the Kilogram that is going down by the force of gravity.
-```
-
-**compression and damping**
-
-```
-Compression and Damping are both set directly in Newtons and they are forces that try to act against the suspension movement.
-A good start would be:
-
-compression = stiffness / 10
-damping = compression * 3
-
-Those are just starting points but you'll have to play with these values and see how the vehicle moves / feels.
-```
-
-**travelMaxUp and travelMaxDown**
-
-```
-travelMaxUp and travelMaxDown are describing how far the wheel can go up/down from the modelled position for the Simulation.
-Both represent the vertical movement of the wheels.
-```
+| Property | Description |
+| --- | --- |
+| wheelHubMass | This value is in KG (Kilogram) and will only apply if no Wheel is attached. |
+| wheelHubRadius | Actual radius of the Wheel Hub to prevent that the Vehicle will sink into the ground when no Wheel is attached. To get the correct radius of the Wheel Hub, we must open the P3D of the Vehicle itself. Click on the "Select Vertices" button at the top. Go into Geometry LOD. The Wheel Hub should be named "wheel_1_1_damper_land", "wheel_2_1_damper_land" etc. Choose one. Now select the vertices furthest down or up of the actual hub and press SHIFT + E. What we need is the value of the Y axis, in the case of our Landerover it is "0.284". Make sure to **not** use minus values when adding it into the config. If your Rear Hubs don't have the same height than your Front Hubs, then do it again for them. |
+| stiffness | Stiffness is the force in Newtons per Meter that acts per unit length of the Suspension System. Depending on your Weight (Mass) you set in your Vehicles Geometry LOD, this entry may vary, as it needs to overcome the Kilogram that is going down by the force of gravity. |
+| compression and damping | Compression and Damping are both set directly in Newtons and they are forces that try to act against the suspension movement. A good start would be: compression = stiffness / 10 ; damping = compression * 3. Those are just starting points but you'll have to play with these values and see how the vehicle moves / feels. |
+| travelMaxUp and travelMaxDown | travelMaxUp and travelMaxDown are describing how far the wheel can go up/down from the modelled position for the Simulation. Both represent the vertical movement of the wheels. |
 
 </details>
