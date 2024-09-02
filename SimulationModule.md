@@ -73,6 +73,27 @@ torqueCurve[]=
 
 <details>
 
+<summary>class CentralDifferential</summary>
+
+# class CentralDifferential
+
+> [!NOTE]
+> Valid only for AWD and 642 drivetrains. It is the differential connecting gearbox with the rest of the driveline.
+
+> [!INFO]
+> The gear ratio has a significant impact on a vehicle's acceleration. A lower gear ratio will result in a slower acceleration than a gear ratio that is > higher.
+> It will also allow a vehicle to reach a higher top speed. If you're looking to improve acceleration, a numerically higher gear ratio is the way to go.
+> This is because a higher gear ratio will provide more torque to the wheels, allowing the vehicle to accelerate faster.
+
+| Property | Description |
+| --- | --- |
+| ratio| Manual or Automatic Gearbox. Supported are: "GEARBOX_MANUAL" and "GEARBOX_AUTOMATIC" |
+| type| The gearbox has one reverse gear ratio so the car can go backwards. |
+
+</details>
+
+<details>
+
 <summary>class Axles</summary>
 
 # class Axles
