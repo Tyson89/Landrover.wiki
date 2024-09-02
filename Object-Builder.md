@@ -27,6 +27,7 @@ Example:
 
 **TBD**
 
+---
 
 ## Geometry
 
@@ -69,6 +70,8 @@ __**Adjusting Center of Mass**__
 - If the Center of Mass is leaning too much to the right or left, then you will notice this In-game when driving.
 - You must make sure your Vehicle is centered on the X Axis!
 
+---
+
 ## Memory
 
 ![Memory](https://github.com/user-attachments/assets/2bb36470-914c-4437-ab8b-2b9d649cf35d)
@@ -92,8 +95,6 @@ __**Adjusting Center of Mass**__
 9. Copy all into your Memory LOD
 10. Profit! You now have all necessary Memory Points easy and quick + on their correct locations!
 
----
----
 
 | Memory Point | Selection Name |
 | --- | --- |
@@ -160,12 +161,15 @@ __**Adjusting Center of Mass**__
 | wheel_1_2_damper_axis | Axis for the Back Left Damper to animate |
 | wheel_2_2_damper_axis | Axis for the Back Right Damper to animate |
 
+---
+
 ## View Geometry
 
 ![ViewGeo](https://github.com/user-attachments/assets/5435f47d-b002-46df-9c37-4020f68572c8)
 
 **TBD**
 
+---
 
 ## Fire Geometry
 
@@ -173,6 +177,7 @@ __**Adjusting Center of Mass**__
 
 **TBD**
 
+---
 
 # Proxies
 
