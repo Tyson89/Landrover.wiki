@@ -53,6 +53,10 @@
 
 __**Driver and Passengers**__
 
-We simply need 2 empty p3d's which we will place preferably in the `proxy` folder.
+- We simply need 2 empty p3d's which we will place preferably in the `proxy` folder.
 
 ![Screenshot 09-02-2024 17 56 23](https://github.com/user-attachments/assets/f1bc0db7-c749-45e7-b1af-e33b4ea9666f)
+
+- In the p3d, we make sure that each Proxy has the correct selection name assigned:
+
+![proxy_selections](https://github.com/user-attachments/assets/50adac1d-8e81-49e1-93cc-a1489211b378)
