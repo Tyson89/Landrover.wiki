@@ -21,6 +21,8 @@
 
 <summary>Geometry</summary>
 
+![Geometry](https://github.com/user-attachments/assets/3ec01849-561d-4648-942e-f916fa2f83a5)
+
 </details>
 
 <details>
