@@ -85,7 +85,7 @@
 - View Geometry
 - Fire Geometry
 
-## Battery, Spark Plug and Radiator
+## Vanilla Attachments
 
 - Vehicle parts to be used as proxies are located under `\DZ\vehicles\parts\`
 
@@ -104,6 +104,8 @@
 | Truck Battery | TruckBattery |
 | Spark Plug | SparkPlug |
 | Glow Plug | GlowPlug |
+| Relector | Reflector_1_1 | Front Left
+| Relector | Reflector_2_1 | Front Right
 
 
 **These can be present in the following LOD's:**
