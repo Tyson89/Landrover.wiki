@@ -27,6 +27,17 @@
 
 ![Geometry](https://github.com/user-attachments/assets/3ec01849-561d-4648-942e-f916fa2f83a5)
 
+Important things to check:
+
+- [x] Convex Components
+- [x] Property Name "autocenter" and value "0"
+- [x] Simple Shape - No unnecessary components.
+- [x] Applied a Mass on ALL components
+- [x] Wheel hubs present and selections assigned
+- [x] Center of Mass
+
+
+
 </details>
 
 <details>
