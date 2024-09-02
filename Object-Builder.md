@@ -1,4 +1,4 @@
-# LOD's
+# LODs
 
 <details>
 
