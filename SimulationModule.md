@@ -7,21 +7,17 @@
 
 <details>
 
-<summary>Test</summary>
-
-## TestHeader
-
-</details>
+<summary>class Axles</summary>
 
 # class Axles
 
-## wheelHubMass
+**wheelHubMass**
 
 ```
 This value is in KG (Kilogram) and will only apply if no Wheel is attached.
 ```
 
-## wheelHubRadius
+**wheelHubRadius**
 
 ```
 Actual radius of the Wheel Hub to prevent that the Vehicle will sink into the ground when no Wheel is attached.
@@ -35,7 +31,7 @@ Make sure to **not** use minus values when adding it into the config.
 If your Rear Hubs don't have the same height than your Front Hubs, then do it again for them.
 ```
 
-## stiffness
+**stiffness**
 
 ```
 Stiffness is the force in Newtons per Meter that acts per unit length of the Suspension System.
@@ -43,7 +39,7 @@ Depending on your Weight (Mass) you set in your Vehicles Geometry LOD, this entr
 as it needs to overcome the Kilogram that is going down by the force of gravity.
 ```
 
-## compression and damping
+**compression and damping**
 
 ```
 Compression and Damping are both set directly in Newtons and they are forces that try to act against the suspension movement.
@@ -55,9 +51,11 @@ damping = compression * 3
 Those are just starting points but you'll have to play with these values and see how the vehicle moves / feels.
 ```
 
-## travelMaxUp and travelMaxDown
+**travelMaxUp and travelMaxDown**
 
 ```
 travelMaxUp and travelMaxDown are describing how far the wheel can go up/down from the modelled position for the Simulation.
 Both represent the vertical movement of the wheels.
 ```
+
+</details>
