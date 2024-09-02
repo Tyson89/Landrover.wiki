@@ -48,3 +48,9 @@
 ![FireGeo](https://github.com/user-attachments/assets/3141a805-41f8-491c-a0f2-f7df05dadd90)
 
 </details>
+
+# Proxies
+
+__**Driver and Passengers**__
+
+![Screenshot 09-02-2024 17 56 23](https://github.com/user-attachments/assets/f1bc0db7-c749-45e7-b1af-e33b4ea9666f)
