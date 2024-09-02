@@ -97,9 +97,10 @@
 
 **Assigned selection names must be:**
 
-- Car Radiator = "CarRadiator"
-- Car Battery  = "CarBattery"
-- Spark Plug   = "SparkPlug"
+- Car Radiator  = "CarRadiator"
+- Car Battery   = "CarBattery"
+- Truck Battery = "TruckBattery"
+- Spark Plug    = "SparkPlug"
 
 
 **These can be present in the following LOD's:**
