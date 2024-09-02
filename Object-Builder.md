@@ -32,6 +32,21 @@ Important things to check:
 - [x] Wheel hubs present and selections assigned
 - [x] Center of Mass
 
+__**Checking Convexity**__
+
+- Structure --> Convexity --> Find Non-Convexities
+- Structure --> Topology --> Find Non-Closed
+
+__**Checking Wheel Hubs**__
+
+**Wheel Hub components must be present with the following selection Names:**
+
+| Hub | Selection Name |
+| --- | --- |
+| Front Left | wheel_1_1_damper_land |
+| Front Right | wheel_2_1_damper_land |
+| Back Left | wheel_1_2_damper_land |
+| Back Right | wheel_2_2_damper_land |
 
 ## Memory
 
