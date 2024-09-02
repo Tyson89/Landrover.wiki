@@ -51,7 +51,7 @@
 
 # Proxies
 
-__**Driver and Passengers**__
+## Driver and Passengers
 
 - We simply need 2 empty p3d's which we will place preferably in the `proxy` folder.
 
