@@ -41,6 +41,8 @@ __**Checking Wheel Hubs**__
 
 **Wheel Hub components must be present with the following selection Names:**
 
+![hubs](https://github.com/user-attachments/assets/ae6f20f6-1771-49ec-aa8e-96efd979409b)
+
 | Hub | Selection Name |
 | --- | --- |
 | Front Left | wheel_1_1_damper_land |
