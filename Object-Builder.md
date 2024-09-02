@@ -3,6 +3,10 @@
 > [!IMPORTANT]
 > Make sure your Vehicle is centered on the X Axis!
 
+Example:
+
+![positionX](https://github.com/user-attachments/assets/532f45f3-26f3-4c51-9a24-0317cf2ad0a8)
+
 > [!IMPORTANT]
 > Make sure your Vehicle is correctly positioned on the Y Axis!
 
