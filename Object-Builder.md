@@ -103,6 +103,7 @@
 | Car Battery | CarBattery |
 | Truck Battery | TruckBattery |
 | Spark Plug | SparkPlug |
+| Glow Plug | GlowPlug |
 
 
 **These can be present in the following LOD's:**
