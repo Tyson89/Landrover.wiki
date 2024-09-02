@@ -13,6 +13,8 @@
 
 <summary>Resolution</summary>
 
+![Screenshot 09-02-2024 17 44 38](https://github.com/user-attachments/assets/944bca77-55b2-44ed-8451-e741b6131494)
+
 </details>
 
 <details>
