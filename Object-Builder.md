@@ -74,3 +74,9 @@
 - In the p3d, we make sure that each Proxy has the correct selection name assigned:
 
 ![proxy_selections2](https://github.com/user-attachments/assets/ff866286-4473-4cda-9053-ab3b1bd47724)
+
+- These need to be present in the following LOD's:
+
+- Resolution LOD
+- View Geometry
+- Fire Geometry
