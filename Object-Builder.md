@@ -29,16 +29,22 @@
 
 <summary>Memory</summary>
 
+![Memory](https://github.com/user-attachments/assets/2bb36470-914c-4437-ab8b-2b9d649cf35d)
+
 </details>
 
 <details>
 
 <summary>View Geometry</summary>
 
+![ViewGeo](https://github.com/user-attachments/assets/5435f47d-b002-46df-9c37-4020f68572c8)
+
 </details>
 
 <details>
 
 <summary>Fire Geometry</summary>
+
+![FireGeo](https://github.com/user-attachments/assets/3141a805-41f8-491c-a0f2-f7df05dadd90)
 
 </details>
