@@ -84,3 +84,26 @@
 - Resolution LOD
 - View Geometry
 - Fire Geometry
+
+## Battery, Spark Plug and Radiator
+
+- Vehicle parts to be used as proxies are located under `\DZ\vehicles\parts\`
+
+- In the p3d, we make sure that each Proxy has the correct selection name assigned:
+
+![radiator](https://github.com/user-attachments/assets/de1b4c99-f1a7-472d-a9e4-d70d303cbad8)
+
+- In this example, we only use the Car Radiator. But of course you can (and should) use the Battery and Spark Plug aswell, if your Vehicle has space for them.
+
+**Assigned selection names must be:**
+
+- Car Radiator = "CarRadiator"
+- Car Battery  = "CarBattery"
+- Spark Plug   = "SparkPlug"
+
+
+**These can be present in the following LOD's:**
+
+- Resolution LOD
+- View Geometry
+- Fire Geometry
