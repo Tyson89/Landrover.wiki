@@ -66,3 +66,11 @@
 - Resolution LOD
 - View Geometry
 - Fire Geometry
+
+## Doors and Wheels
+
+- Doors and Wheels proxies are also located in the `proxy` folder for this example (see first screenshot)
+
+- In the p3d, we make sure that each Proxy has the correct selection name assigned:
+
+![proxy_selections2](https://github.com/user-attachments/assets/ff866286-4473-4cda-9053-ab3b1bd47724)
