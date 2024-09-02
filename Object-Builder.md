@@ -1,6 +1,6 @@
 # LODs
 
-> [!NOTE]
+> [!IMPORTANT]
 > There are a few very specific things to consider.
 > Do not rush. Take your time. It's not Rocket Science, but you need patience.
 
