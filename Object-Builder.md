@@ -92,7 +92,10 @@ __**Adjusting Center of Mass**__
 9. Copy all into your Memory LOD
 10. Profit! You now have all necessary Memory Points easy and quick + on their correct locations!
 
-| Item | Selection Name |
+---
+---
+
+| Memory Point | Selection Name |
 | --- | --- |
 | dial_temp_axis | Axis for the Temperature Dial used in model.cfg |
 | fuel_1_axis | Axis for the Fuel Dial used in model.cfg |
