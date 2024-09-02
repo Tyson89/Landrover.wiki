@@ -139,13 +139,23 @@ __**Adjusting Center of Mass**__
 | pos_codriver_dir | Direction to get in Co Driver Seat. Defined in config.cpp --> class Crew |
 | pos_cargo | Cargo Seat Get-In position a Player must stand close to. Defined in config.cpp --> class Crew |
 | pos_cargo_dir | Direction to get in Cargo Seat. Defined in config.cpp --> class Crew |
-| seat_con_1_1 | Condition Point for "seat_driver". Defined in Vehicle's script -->  |
-| seat_con_2_1 | Condition Point for "seat_codriver" |
-| seat_con_1_2 | Condition Point for "seat_cargo1" |
+| seat_con_1_1 | Condition Point for "seat_driver". Defined in Vehicle's script --> GetDoorConditionPointFromSelection |
+| seat_con_2_1 | Condition Point for "seat_codriver". Defined in Vehicle's script --> GetDoorConditionPointFromSelection |
+| seat_con_1_2 | Condition Point for "seat_cargo1". Defined in Vehicle's script --> GetDoorConditionPointFromSelection |
 | wheel_1_1 | Position of Front Left Wheel |
 | wheel_2_1 | Position of Front Right Wheel |
 | wheel_1_2 | Position of Back Left Wheel |
 | wheel_2_2 | Position of Back Right Wheel |
+| wheel_1_1_axis | Axis for the Front Left Wheel to rotate when driving. Must be very precise! |
+| wheel_2_1_axis | Axis for the Front Right Wheel to rotate when driving. Must be very precise! |
+| wheel_1_2_axis | Axis for the Back Left Wheel to rotate when driving. Must be very precise! |
+| wheel_2_2_axis | Axis for the Back Right Wheel to rotate when driving. Must be very precise! |
+| wheel_1_1_steering_axis | Axis for the Front Left Wheel when steering |
+| wheel_2_1_steering_axis | Axis for the Front Right Wheel when steering |
+| wheel_1_1_damper_axis | Axis for the Front Left Damper to animate |
+| wheel_2_1_damper_axis | Axis for the Front Right Damper to animate |
+| wheel_1_2_damper_axis | Axis for the Back Left Damper to animate |
+| wheel_2_2_damper_axis | Axis for the Back Right Damper to animate |
 
 ## View Geometry
 
