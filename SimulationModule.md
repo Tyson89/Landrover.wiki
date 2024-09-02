@@ -47,13 +47,13 @@ torqueCurve[]=
 
 <summary>class Clutch</summary>
 
-</details>
-
 | Property | Description |
 | --- | --- |
 | maxTorqueTransfer | Maximal torque in Nm that the clutch can transfer before it starts to slip. |
 | uncoupleTime| Time in seconds to disengage clutch. |
 | coupleTime| Time in seconds to engage clutch. |
+
+</details>
 
 <details>
 
