@@ -70,6 +70,11 @@ __**Adjusting Center of Mass**__
 - If the Center of Mass is leaning too much to the right or left, then you will notice this In-game when driving.
 - You must make sure your Vehicle is centered on the X Axis!
 
+> [!TIP]
+> You have to disable DirectX to see the center of Mass:
+
+![centerofmass](https://github.com/user-attachments/assets/ca430662-7954-46d3-97d4-7bfbc080fd57)
+
 ---
 
 ## Memory
