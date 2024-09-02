@@ -1,7 +1,8 @@
 # LODs
 
-<details>
+> [!IMPORTANT]
 
+<details>
 <summary>Resolution</summary>
 
 </details>
