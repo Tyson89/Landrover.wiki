@@ -30,7 +30,33 @@ torqueCurve[]=
     7300,0
 };
 
-The first number is the rpm, the second the torque applied.
+The first number is the rpm, the second the amount of torque applied.
+```
+
+**inertia**
+
+```
+Inertia is pretty much self-explanatory. The amount of Inertia you should define, depends on what kind of Vehicle you will import.
+If it's a Racing Car, then it should have a low value, if it's a old Truck (example: Vanilla V3S) it should have a high value.
+Play around and test with it.
+```
+
+**frictionTorque**
+
+```
+The minimum friction torque (Nm) which will always be applied by the engine.
+```
+
+**rollingFriction**
+
+```
+Coefficient multiplied by the frictionTorque.
+```
+
+**viscousFriction**
+
+```
+Coefficient multiplied by the frictionTorque squared.
 ```
 
 </details>
