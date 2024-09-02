@@ -73,8 +73,79 @@ __**Adjusting Center of Mass**__
 
 ![Memory](https://github.com/user-attachments/assets/2bb36470-914c-4437-ab8b-2b9d649cf35d)
 
-**TBD**
+**Memory Points:**
 
+> [!TIP]
+> Many Memory Points are references for Selections (Components) in View and/or Fire Geometry.
+> An easy way to create Memory Points from their references from other LOD's is to do it like in the following example:
+
+**In this example we assume you already made all "dmgZone" components in Fire Geometry.**
+
+1. Copy all "dmgZone" selections.
+2. Make a new "Edit" LOD.
+3. Paste them in there,
+4. Delete all "Component01" "Component02" etc selection Names. Only the selection Names, not the actual components!
+5. Now you should only see "dmgZone" Selection Names.
+6. Click on one, then press `CTRL + D`
+7. This will merge all selected components into one memory point.
+8. Repeat with the rest until you only have Memory Points left.
+9. Copy all into your Memory LOD
+10. Profit! You now have all necessary Memory Points easy and quick + on their correct locations!
+
+| Item | Selection Name |
+| --- | --- |
+| dial_temp_axis | Axis for the Temperature Dial used in model.cfg |
+| fuel_1_axis | Axis for the Fuel Dial used in model.cfg |
+| mph_axis | Axis for the MPH Dial used in model.cfg |
+| rpm_axis | Axis for the RPM Dial used in model.cfg |
+| dmgZone_back | Damage Zone Back "Bumper" |
+| dmgZone_engine | Damage Zone Engine |
+| dmgZone_chassis | Damage Zone Chassis |
+| dmgZone_front | Damage Zone Front "Bumper" |
+| dmgZone_roof | Damage Zone Roof |
+| dmgZone_fender_1_1 | Damage Zone Fender Front Left |
+| dmgZone_fender_2_1 | Damage Zone Fender Front Right |
+| dmgZone_fender_1_2 | Damage Zone Fender Back Left |
+| dmgZone_fender_2_2 | Damage Zone Fender Back Right |
+| dmgZone_windowFront | Damage Zone Front Window |
+| dmgZone_fuelTank | Damage Zone Fuel Tank |
+| dmgZone_lights_1_1 | Damage Zone Front Left Light |
+| dmgZone_lights_2_1 | Damage Zone Front Right Light |
+| doors_codriver_axis | Axis for the Co Driver Door to Animate when Opening or Closing used in model.cfg |
+| doors_driver_axis | Axis for the Driver Door to Animate when Opening or Closing used in model.cfg |
+| doors_hood_axis | Axis for the Hood to Animate when Opening or Closing used in model.cfg |
+| doors_trunk_axis | Axis for the Trunk to Animate when Opening or Closing used in model.cfg |
+| drivewheel_axis | Axis for the Steering Wheel to animate when turning used in model.cfg |
+| drown_engine | This Memory Point is very important! If Water In-Game reaches the local position of this point, the Engine will start to receive damage from Water. If this Memory Point is not defined, vector "0 0 0" is being applied. You do not want this.|
+| Engine | location of the Engine |
+| light_1_2 | Rear Left Light location |
+| light_2_2 | Rear Right Light location |
+| light_left | Starting point of Front Left light |
+| light_left_dir | Point being used from "light_left" to calculate the direction |
+| light_right | Starting point of Front Right light |
+| light_right_dir | Point being used from "light_right" to calculate the direction |
+| light_reverse | Reverse Light location |
+| seat_driver | Driver Seat position |
+| seat_codriver | Co Driver Seat position |
+| seat_cargo1 | Cargo1 Seat position |
+| seat_cargo2 | Cargo2 Seat position |
+| seat_cargo3 | Cargo3 Seat position |
+| seat_cargo4 | Cargo4 Seat position |
+| seat_cargo5 | Cargo5 Seat position |
+| seat_cargo6 | Cargo6 Seat position |
+| pos_driver | Driver Seat Get-In position a Player must stand close to. Defined in config.cpp --> class Crew |
+| pos_driver_dir | Direction to get in Driver Seat. Defined in config.cpp --> class Crew |
+| pos_codriver | Co Driver Seat Get-In position a Player must stand close to. Defined in config.cpp --> class Crew |
+| pos_codriver_dir | Direction to get in Co Driver Seat. Defined in config.cpp --> class Crew |
+| pos_cargo | Cargo Seat Get-In position a Player must stand close to. Defined in config.cpp --> class Crew |
+| pos_cargo_dir | Direction to get in Cargo Seat. Defined in config.cpp --> class Crew |
+| seat_con_1_1 | Condition Point for "seat_driver". Defined in Vehicle's script -->  |
+| seat_con_2_1 | Condition Point for "seat_codriver" |
+| seat_con_1_2 | Condition Point for "seat_cargo1" |
+| wheel_1_1 | Position of Front Left Wheel |
+| wheel_2_1 | Position of Front Right Wheel |
+| wheel_1_2 | Position of Back Left Wheel |
+| wheel_2_2 | Position of Back Right Wheel |
 
 ## View Geometry
 
