@@ -59,6 +59,20 @@ torqueCurve[]=
 
 <details>
 
+<summary>class Gearbox</summary>
+
+# class Gearbox
+
+| Property | Description |
+| --- | --- |
+| type| Manual or Automatic Gearbox. Supported are: "GEARBOX_MANUAL" and "GEARBOX_AUTOMATIC" |
+| reverse| The gearbox has one reverse gear ratio so the car can go backwards. |
+| ratios| Forward gear ratios. Connects engine and driveline. Simply put, it is a set of gears that allow the rotational speed of the driveline to be varied while maintaining RPM of the engine within its effective range.  |
+
+</details>
+
+<details>
+
 <summary>class Axles</summary>
 
 # class Axles
