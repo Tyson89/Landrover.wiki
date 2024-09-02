@@ -1,9 +1,14 @@
 # LODs
 
-> [!TIP]
-> There are a few very specific things to consider.
-> Do not rush. Take your time. It's not Rocket Science, but you need patience.
+> [!IMPORTANT]
+> Make sure your Vehicle is centered on the X Axis!
 
+> [!IMPORTANT]
+> Make sure your Vehicle is correctly positioned on the Y Axis!
+
+Example:
+
+![positionY](https://github.com/user-attachments/assets/9d3439cd-9b17-4b65-bb3d-767579329f37)
 
 > [!IMPORTANT]
 > Fire Geometry!
