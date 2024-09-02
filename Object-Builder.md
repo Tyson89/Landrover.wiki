@@ -1,7 +1,13 @@
 # LODs
 
+> [!NOTE]
+> There are a few very specific things to consider.
+> Do not rush. Take your time. It's not Rocket Science, but you need patience.
+
 > [!IMPORTANT]
-> test
+> You will need a Fire Geometry!
+> You might have imported a few items without an actual Fire Geometry and got away with it.
+> You will not get away with it when importing a Vehicle!
 
 <details>
 
