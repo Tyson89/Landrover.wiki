@@ -6,7 +6,7 @@
 
 > [!TIP]
 > In this wiki I try to explain the process of importing cars into DayZ as good and detailed as possible.
-> I assume that you are not a beginner, because I will avoid explaining “basics”. In general, you should already know the basics and have already created > a mod or two.
+> I assume that you are not a beginner, because I will avoid explaining “basics”. In general, you should already know the basics and have already created a mod or two.
 > If you are unsure whether you have already mastered the “basics” or “fundamentals”, then you probably haven't :P
 
 > [!IMPORTANT]
