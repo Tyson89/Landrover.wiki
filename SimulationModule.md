@@ -9,7 +9,31 @@
 
 <summary>class Engine</summary>
 
-test
+**torqueCurve**
+
+```
+The torqueCurve will define how much torque (in Newton Meters) will be used with how much rpm.
+
+example: torqueCurve[]={650,0,850,110,1200,150,2500,200,4350,160,7300,0};
+
+To give you a better understanding, you could also format it like this:
+
+torqueCurve[]=
+{
+    650,0,
+    850,110,
+    1200,150,
+    2500,200,
+    4350,160,
+    7300,0
+};
+
+The first number is the rpm, the second the torque applied.
+```
+
+</details>
+
+<details>
 
 <summary>class Axles</summary>
 
