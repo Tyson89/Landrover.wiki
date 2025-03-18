@@ -1,8 +1,12 @@
 # config.cpp
 
+<details>
+
 <summary>Vehicle</summary>
 
 # Vehicle
+
+</details>
 
 <summary>Car Doors</summary>
 
