@@ -11,9 +11,44 @@
 
 # Car Doors
 
+## General entries:
+
 | Property | Description |
 | --- | --- |
 | scope | 0 = private (not spawnable, usually used for base classes to inherit from) - 1 = protected (mainly used for static items such as Buildings) - 2 = public (spawnable via admin tools, Mission files (CE) etc...) |
+| displayName | Name you see ingame as player when pointing at item |
+| descriptionShort | Description of item |
+| Model | path to p3d file of item |
+| weight | How much the item weights when in hands or inventory of Player (in grams) |
+| itemSize | Inventory item size |
+| itemBehaviour | 0 = heavy item; 1= onehanded item; 2 = twohanded item |
+| inventorySlot | slot name of item |
+| rotationFlags | placement rotation value when item spawns in World. Default is 0. Unfortunately, there is no further official information. |
+| physLayer | Should item have collision? "item_large" = collision - "item_small" - NO collision |
+
+## DamageSystem
+
+> [!NOTE]
+> If your Door has more than 1 Damagezone, you should subdivide them into "DamageZones" in your config.cpp. The Landrover sample is setup this way.
+> This way you can define multiple damagezones for 1 item. In this example we have the Door and the Glass separated.
+
+| Property | Description |
+| --- | --- |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
 
 </details>
 
