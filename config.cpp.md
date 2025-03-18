@@ -26,7 +26,7 @@
 | rotationFlags | placement rotation value when item spawns in World. Default is 0. Unfortunately, there is no further official information. |
 | physLayer | Should item have collision? "item_large" = collision - "item_small" - NO collision |
 
-## DamageSystem
+## DamageSystem:
 
 > NOTE
 
@@ -36,21 +36,10 @@
 
 | Property | Description |
 | --- | --- |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
+| hitpoints | Health of item |
+| fatalInjuryCoef | float; -1 = DamageZone will not affect Entity/Item if ruined. If value is > 0 then the Items GlobalHealth will be directly affected and can despawn if said DamageZone is ruined. For Doors,  |
+| transferToGlobalCoef | Received Damage will be transferred to GlobalHealth multiplied by coef |
+| componentNames | DamageZone component selection name in p3d |
 
 </details>
 
