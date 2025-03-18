@@ -28,9 +28,11 @@
 
 ## DamageSystem
 
-> [!NOTE]
+> NOTE
+
 > If your Door has more than 1 Damagezone, you should subdivide them into "DamageZones" in your config.cpp. The Landrover sample is setup this way.
-> This way you can define multiple damagezones for 1 item. In this example we have the Door and the Glass separated.
+> This way you can define multiple damagezones for 1 item. In this example we have the Door and the Window separated.
+> 'class GlobalHealth' contains the Main Health of the item, while 'class DamageZones' contains each Damage Zone. class Door and class Window.
 
 | Property | Description |
 | --- | --- |
