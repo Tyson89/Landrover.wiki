@@ -3,14 +3,6 @@
 <details>
 <summary>Vehicle</summary>
 
-# Vehicle
-</details>
-
-<details>
-<summary>Car Doors</summary>
-
-# Car Doors
-
 ## General entries:
 
 | Property | Description |
@@ -25,6 +17,14 @@
 | inventorySlot | slot name of item |
 | rotationFlags | placement rotation value when item spawns in World. Default is 0. Unfortunately, there is no further official information. |
 | physLayer | Should item have collision? "item_large" = collision - "item_small" - NO collision |
+
+# Vehicle
+</details>
+
+<details>
+<summary>Car Doors</summary>
+
+# Car Doors
 
 ## DamageSystem:
 
@@ -47,4 +47,20 @@
 <summary>Wheels</summary>
 
 # Wheels
+
+## General entries:
+
+| Property | Description |
+| --- | --- |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
+
 </details>
