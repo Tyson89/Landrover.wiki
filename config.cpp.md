@@ -1,5 +1,9 @@
 # config.cpp
 
+> [!IMPORTANT]
+> Before you continue, make sure your Wheel is properly centered!
+> In Object Builder, click "Structure" ---> "Center All"
+
 ## General entries:
 
 | Property | Description |
