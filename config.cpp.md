@@ -15,6 +15,21 @@
 | rotationFlags | placement rotation value when item spawns in World. Default is 0. Unfortunately, there is no further official information. |
 | physLayer | Should item have collision? "item_large" = collision - "item_small" - NO collision |
 
+
+
+| repairableWithKits | Description |
+| --- | --- |
+| 1 | WeaponCleaningKit |
+| 2 | SewingKit |
+| 3 | LeatherSewingKit |
+| 4 | Whetstone |
+| 5 | DuctTape |
+| 6 | TireRepairKit |
+| 7 | ElectronicRepairKit |
+| 8 | EpoxyPutty |
+| 9 | not defined - assuming it was PipeWrench until Patch 1.19 |
+| 10 | Blowtorch |
+
 <details>
 <summary>Vehicle</summary>
 
