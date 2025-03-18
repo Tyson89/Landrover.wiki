@@ -1,8 +1,5 @@
 # config.cpp
 
-<details>
-<summary>Vehicle</summary>
-
 ## General entries:
 
 | Property | Description |
@@ -17,6 +14,9 @@
 | inventorySlot | slot name of item |
 | rotationFlags | placement rotation value when item spawns in World. Default is 0. Unfortunately, there is no further official information. |
 | physLayer | Should item have collision? "item_large" = collision - "item_small" - NO collision |
+
+<details>
+<summary>Vehicle</summary>
 
 # Vehicle
 </details>
