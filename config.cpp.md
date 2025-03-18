@@ -14,11 +14,12 @@
 | inventorySlot | slot name of item |
 | rotationFlags | placement rotation value when item spawns in World. Default is 0. Unfortunately, there is no further official information. |
 | physLayer | Should item have collision? "item_large" = collision - "item_small" - NO collision |
+| repairableWithKits | With which repairing Item can this Item be repaired - see list below. |
+| repairCosts | integer; How much (in %) should repair Kit quantity be reduced after use. |
 
+## 'repairableWithKits' Info:
 
-## Additional Info:
-
-| repairableWithKits | Description |
+| value | Description |
 | --- | --- |
 | 1 | WeaponCleaningKit |
 | 2 | SewingKit |
@@ -68,15 +69,12 @@
 
 | Property | Description |
 | --- | --- |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
+| radiusByDamage | array; Wheel radius depending on Damage State. First value is damage value, second the radius value and so on... |
+| radius | To get the correct radius of the Wheel, we must open the P3D of the actual Wheel. Click on the "Select Vertices" button at the top. Now select the vertices furthest down or up and press SHIFT + E. What we need is the value of the Y axis, in the case of our Landerover it is "0.451". Make sure to not use minus values when adding it into the config. |
+| width | To get the correct width of the Wheel, we must open the P3D of the actual Wheel. Click on the "Select Vertices" button at the top. Now select the vertices furthest to the right or left and press SHIFT + E. What we need is the value of the X axis, in the case of our Landerover it is "0.142". Make sure to not use minus values when adding it into the config. |
+| tyreOffroadResistance | float; range: 0.0 - 1.0; A value of 1.0 will give a Vehicle the best traction offroad. A value of 0.0 the worst. The best value depends on the Vehicle type. |
+| tyreGrip | float; range: 0.0 - 1.0; General 'Grip' of Wheels when driving. The higher the more grip. |
+| tyreRollResistance | float; range: 0.0 - 1.0; How much the Wheels will resist to roll when moving. |
+
 
 </details>
