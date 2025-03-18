@@ -36,6 +36,30 @@
 <summary>Vehicle</summary>
 
 # Vehicle
+
+| Property | Description |
+| --- | --- |
+| frontReflectorMatOn | Path to Material (rvmat) when Front lights are on |
+| frontReflectorMatOff | Path to Material (rvmat) when Front lights are off |
+| brakeReflectorMatOn | Path to Material (rvmat) of Break lights when pressing Breaks |
+| brakeReflectorMatOff | Path to Material (rvmat) when Break lights are off |
+| TailReflectorMatOn | Path to Material (rvmat) of Back lights when Front lights are on |
+| TailReflectorMatOff | Path to Material (rvmat) of Back lights when Front lights are off |
+| ReverseReflectorMatOn | Path to Material (rvmat) of Reverse lights when shifting in reverse |
+| ReverseReflectorMatOff | Path to Material (rvmat) when Reverse lights are off |
+| dashboardMatOn | Path to Material (rvmat) of Dashboard when Front lights are on |
+| dashboardMatOff | Path to Material (rvmat) of Dashboard when Front lights are off |
+| fuelCapacity | Capacity of Fuel Tank in Liter |
+| fuelConsumption | No official documentation/information. A good advice is to orient yourself on Vanilla Vehicle Values. |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
+
 </details>
 
 <details>
