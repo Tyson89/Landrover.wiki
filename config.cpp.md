@@ -16,6 +16,7 @@
 | physLayer | Should item have collision? "item_large" = collision - "item_small" - NO collision |
 
 
+## Additional Info:
 
 | repairableWithKits | Description |
 | --- | --- |
