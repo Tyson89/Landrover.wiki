@@ -74,19 +74,12 @@
 | displayName | Dispalyname of DamageZone Component you're looking at ingame |
 | memoryPoints | array; Memory Point selection of Damage Zone |
 | componentNames | array; View/Fire Geometry selection of Damage Zone |
+| transferToGlobalCoef | Received Damage will be transferred to GlobalHealth multiplied by coef |
+| fatalInjuryCoef | float; -1 = DamageZone will not affect Vehicle if ruined. If value is > 0 then the Vehicles GlobalHealth will be directly affected and can despawn if said DamageZone is ruined. Should only be > 0 in class Engine |
 | transferToZonesNames | array; To which DamageZones should received damage be transferred |
 | transferToZonesCoefs | array; Received Damage will be transferred to selected Zone multiplied by coef |
 | inventorySlots | array; To which Attachment should received damage be transferred |
 | inventorySlotsCoefs | array; Received Damage will be transferred to selected Attachment multiplied by coef |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
 
 </details>
 
@@ -106,7 +99,7 @@
 | Property | Description |
 | --- | --- |
 | hitpoints | Health of item |
-| fatalInjuryCoef | float; -1 = DamageZone will not affect Entity/Item if ruined. If value is > 0 then the Items GlobalHealth will be directly affected and can despawn if said DamageZone is ruined. For Doors,  |
+| fatalInjuryCoef | float; -1 = DamageZone will not affect Entity/Item if ruined. If value is > 0 then the Items GlobalHealth will be directly affected and can despawn if said DamageZone is ruined. |
 | transferToGlobalCoef | Received Damage will be transferred to GlobalHealth multiplied by coef |
 | componentNames | DamageZone component selection name in p3d |
 
