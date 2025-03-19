@@ -55,6 +55,30 @@
 | dashboardMatOff | Path to Material (rvmat) of Dashboard when Front lights are off |
 | fuelCapacity | Capacity of Fuel Tank in Liter |
 | fuelConsumption | No official documentation/information. A good advice is to orient yourself on Vanilla Vehicle Values. |
+
+
+## class Crew
+
+| Property | Description |
+| --- | --- |
+| actionSel | selection in View Geometry to enter the seat you're looking on. |
+| proxyPos | Which Proxy selection is part of it |
+| getInPos | Memory Point selection name to get the position to enter the seat |
+| getInDir | Memory Point selection name to get direction to enter the seat |
+| isDriver | integer; 0 or 1; Default 0. Only needed in class Driver |
+
+## DamageSystem
+
+| Property | Description |
+| --- | --- |
+| displayName | Dispalyname of DamageZone Component you're looking at ingame |
+| memoryPoints | array; Memory Point selection of Damage Zone |
+| componentNames | array; View/Fire Geometry selection of Damage Zone |
+| transferToZonesNames | array; To which DamageZones should received damage be transferred |
+| transferToZonesCoefs | array; Received Damage will be transferred to selected Zone multiplied by coef |
+| inventorySlots | array; To which Attachment should received damage be transferred |
+| inventorySlotsCoefs | array; Received Damage will be transferred to selected Attachment multiplied by coef |
+|  |  |
 |  |  |
 |  |  |
 |  |  |
@@ -71,7 +95,7 @@
 
 # Car Doors
 
-## DamageSystem:
+## DamageSystem
 
 > NOTE
 
@@ -93,7 +117,7 @@
 
 # Wheels
 
-## General entries:
+## General entries
 
 | Property | Description |
 | --- | --- |
